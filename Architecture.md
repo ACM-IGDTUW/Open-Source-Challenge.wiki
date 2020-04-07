@@ -1,0 +1,1 @@
+This page explains the architecture of the source code.
