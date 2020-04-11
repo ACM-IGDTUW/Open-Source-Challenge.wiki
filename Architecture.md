@@ -1,5 +1,3 @@
-# Architecure
-
 The basic file structure of the repository is explained through this diagram:
 
 ![image](https://github.com/ACM-IGDTUW/Open-Source-Challenge/blob/master/public/img/Untitled%20Document%20(1).png)
